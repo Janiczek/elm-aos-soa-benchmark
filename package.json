@@ -1,0 +1,14 @@
+{
+    "name": "elm-aos-soa",
+    "private": true,
+    "scripts": {
+        "bench": "elm-bench run --skip-test -r markdown",
+        "postinstall": "elm-tooling install"
+    },
+    "devDependencies": {
+        "elm-bench": "1.1.1"
+    },
+    "dependencies": {
+        "elm-tooling": "^1.20.0"
+    }
+}
